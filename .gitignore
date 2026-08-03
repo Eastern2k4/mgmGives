@@ -1,0 +1,47 @@
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Diff files
+*.diff
+
+# Local data
+body.json
+cookies.txt
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+
+# Backend env
+mgm-gives-be/.env
+mgm-gives-be/.env.*
+
+!mgm-gives-be/.env.example
+
+# Frontend env
+mgm-gives-fe/.env
+mgm-gives-fe/.env.*
+
+!mgm-gives-fe/.env.example
+
+# Node
+mgm-gives-fe/node_modules/
+
+# Java
+mgm-gives-be/target/
+
+# Claude Code
+.claude/
+
+**/.git_backup/
+
+.git_backup/
+**/.git_backup/
